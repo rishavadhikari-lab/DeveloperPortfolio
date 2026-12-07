@@ -1,0 +1,37 @@
+# Linux Command Execution Evidence
+
+## Environment
+Terminal: Git Bash (MINGW64)
+Operating System: Windows
+
+## 1. Current Directory
+Command: `pwd`
+
+## 2. List Files
+Command: `ls`
+
+## 3. Current User
+Command: `whoami`
+
+## 4. System Information
+Command: `uname -a`
+
+## 5. Hostname
+Command: `hostname`
+
+## 6. Date and Time
+Command: `date`
+
+## 7. Disk Usage
+Command: `df -h`
+
+## 8. Directory Creation
+Command: `mkdir linux_practice`
+
+## 9. File Creation
+Command: `touch test.txt`
+
+## 10. File Permissions
+Command: `ls -l`
+
+Note: The `free -h` command is not supported in the current Git Bash environment. Ubuntu/WSL can be used to obtain genuine Linux memory information.

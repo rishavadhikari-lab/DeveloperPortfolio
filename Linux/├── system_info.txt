@@ -1,0 +1,14 @@
+LINUX SYSTEM PROFILE
+
+Operating System: Ubuntu Linux
+Shell: Bash
+Purpose: Linux command-line practice
+
+System Information Commands:
+1. uname -a
+2. hostname
+3. whoami
+4. pwd
+5. df -h
+6. free -h
+7. date
